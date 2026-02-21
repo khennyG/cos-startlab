@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>COS StartLab — Azure Architecture Diagram</title>
+<title>COS StartLab - Azure Architecture Diagram</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { background: #fff; font-family: 'Segoe UI', Arial, sans-serif; }
@@ -14,7 +14,7 @@
 </head>
 <body>
 <div class="page">
-  <h1>COS StartLab — Azure Architecture Diagram</h1>
+  <h1>COS StartLab - Azure Architecture Diagram</h1>
   <p class="subtitle">College of Science · Northeastern University · AI Prompt Library &amp; Use Case Gallery</p>
 
 <!-- ============================================================
@@ -115,7 +115,7 @@
 
 
   <!-- ══════════════════════════════════════════════════
-       CENTER — AZURE RESOURCE GROUP (dashed)
+       CENTER - AZURE RESOURCE GROUP (dashed)
        x=270, y=0, w=660, h=640
   ══════════════════════════════════════════════════ -->
 
@@ -128,8 +128,8 @@
   <rect x="485" y="28" width="370" height="112" rx="7"
         fill="#F3E8FF" stroke="#7B4AB1" stroke-width="2"/>
   <text x="499" y="48" font-size="13" font-weight="700" fill="#4A235A">Azure Static Web Apps</text>
-  <text x="499" y="64" font-size="11" fill="#7B4AB1">(Next.js / React)  —  Frontend Hosting</text>
-  <text x="499" y="82" font-size="11" fill="#333">• Serves public site — no login required</text>
+  <text x="499" y="64" font-size="11" fill="#7B4AB1">(Next.js / React) - Frontend Hosting</text>
+  <text x="499" y="82" font-size="11" fill="#333">• Serves public site - no login required</text>
   <text x="499" y="97" font-size="11" fill="#333">• Submit UI visible only after auth + role check</text>
   <text x="499" y="112" font-size="11" fill="#333">• Sends all API calls to Azure Functions</text>
   <text x="499" y="128" font-size="9" fill="#666" font-style="italic">Why: Zero server management, auto-deploys on every GitHub push</text>
@@ -179,7 +179,7 @@
   <text x="499" y="535" font-size="9" fill="#666" font-style="italic">Why: COS faculty check happens here, not in browser where it could be bypassed</text>
 
   <!-- ══════════════════════════════════════════════════
-       RIGHT COLUMN — BACKEND SYSTEMS
+       RIGHT COLUMN - BACKEND SYSTEMS
        Container: x=960, y=0, w=280, h=640
        Each box: x=972, w=256
   ══════════════════════════════════════════════════ -->
@@ -209,7 +209,7 @@
   <text x="1086" y="202" font-size="11" fill="#333">• PDFs / screenshots / attachments</text>
   <text x="1086" y="218" font-size="11" fill="#333">• Organized by submission ID</text>
   <text x="1086" y="234" font-size="10" fill="#888">Written by Functions on file upload</text>
-  <text x="1086" y="250" font-size="9" fill="#666" font-style="italic">Why: Keeps files separate from DB — cheaper and scalable</text>
+  <text x="1086" y="250" font-size="9" fill="#666" font-style="italic">Why: Keeps files separate from DB - cheaper and scalable</text>
 
   <!-- KEY VAULT: y=280, h=108 -->
   <rect x="1072" y="280" width="266" height="108" rx="6"
@@ -229,7 +229,7 @@
   <text x="1086" y="452" font-size="11" fill="#333">• Logs / metrics / error tracking</text>
   <text x="1086" y="468" font-size="11" fill="#333">• Function latency &amp; usage analytics</text>
   <text x="1086" y="482" font-size="10" fill="#888">Monitors Functions + Static Web Apps</text>
-  <text x="1086" y="498" font-size="9" fill="#666" font-style="italic">Why: Monitors errors, performance, usage — built into Azure</text>
+  <text x="1086" y="498" font-size="9" fill="#666" font-style="italic">Why: Monitors errors, performance, usage - built into Azure</text>
 
   <!-- GITHUB: y=524, h=110 -->
   <rect x="1072" y="524" width="266" height="110" rx="6"
@@ -237,7 +237,7 @@
   <text x="1086" y="542" font-size="12" font-weight="700" fill="#37474F">GitHub</text>
   <text x="1086" y="558" font-size="10" fill="#888">Source Control &amp; CI/CD</text>
   <text x="1086" y="574" font-size="11" fill="#333">• Source control / version history</text>
-  <text x="1086" y="590" font-size="11" fill="#333">• CI/CD — auto deploy on push to main</text>
+  <text x="1086" y="590" font-size="11" fill="#333">• CI/CD - auto deploy on push to main</text>
   <text x="1086" y="604" font-size="10" fill="#888">Deploys Static Web Apps + Functions</text>
   <text x="1086" y="620" font-size="9" fill="#666" font-style="italic">Why: Every change tracked + auto-deployed</text>
 
@@ -421,11 +421,11 @@
 
   <circle cx="44" cy="530" r="10" fill="#217346"/>
   <text x="44" y="534" font-size="9" font-weight="700" fill="white" text-anchor="middle">1</text>
-  <text x="60" y="534" font-size="11" fill="#2980B9">HTTP — public browsing, no login</text>
+  <text x="60" y="534" font-size="11" fill="#2980B9">HTTP - public browsing, no login</text>
 
   <circle cx="44" cy="554" r="10" fill="#0078D4"/>
   <text x="44" y="558" font-size="9" font-weight="700" fill="white" text-anchor="middle">2</text>
-  <text x="60" y="558" font-size="11" fill="#0078D4">SSO auth — SWA ↔ Entra (dashed)</text>
+  <text x="60" y="558" font-size="11" fill="#0078D4">SSO auth - SWA ↔ Entra (dashed)</text>
 
   <circle cx="44" cy="578" r="10" fill="#555"/>
   <text x="44" y="582" font-size="9" font-weight="700" fill="white" text-anchor="middle">3</text>
